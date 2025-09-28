@@ -1,0 +1,52 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #90909e ;
+}
+.portfolio{
+    background-color: darkgray;
+    padding: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    font-size: 30px;
+    color: black;
+    text-align: center;
+    border: 10px;
+    border-color: grey;
+    border-style: solid;
+}
+header {
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    float: inline-end;
+}
+
+.info {
+    display: inline-block;
+    font-size: 25px;
+    font-style: normal;
+    /* font-weight: 100; */
+}
+
+p {
+    text-align: center;
+    padding: 30px;
+    font-size: 20px;
+    font-weight: 2000;
+    font-style: italic;
+}
+
+footer {
+
+    text-align: center;
+    padding: 15px;
+    background-color: darkgray;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    font-weight: 100;
+    color: black;
+    border: 10px;
+    border-color: grey;
+    border-style: solid;
+}
